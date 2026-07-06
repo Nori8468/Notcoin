@@ -1,1 +1,1 @@
-# Notcoin
+nice# Notcoin
